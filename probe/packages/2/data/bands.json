@@ -1,0 +1,55 @@
+[
+  {
+    "bandId": "lab_0",
+    "name": "Glutwald"
+  },
+  {
+    "bandId": "lab_1",
+    "name": "Kupfermond"
+  },
+  {
+    "bandId": "lab_2",
+    "name": "Nachtmoor"
+  },
+  {
+    "bandId": "lab_3",
+    "name": "Schwarzfarn"
+  },
+  {
+    "bandId": "lab_4",
+    "name": "Morgenrot"
+  },
+  {
+    "bandId": "lab_5",
+    "name": "Nebelgrat"
+  },
+  {
+    "bandId": "lab_6",
+    "name": "Frostzinn Labor"
+  },
+  {
+    "bandId": "lab_7",
+    "name": "Kieselwind Labor"
+  },
+  {
+    "bandId": "lab_8",
+    "name": "Zinnblitz Labor"
+  },
+  {
+    "bandId": "band_sturmfels",
+    "name": "Sturmfels",
+    "alternativeNames": [
+      "Sturmfels"
+    ],
+    "subgenres": [],
+    "images": [],
+    "sources": [
+      {
+        "sourceId": "src_rhz_2027_daily_split",
+        "sourceName": "RHZ Testdaten - erfundener Spielplan",
+        "url": "https://probe.invalid/src_rhz_2027_daily_split",
+        "fetchedAt": "2026-12-14T12:00:00Z"
+      }
+    ]
+  }
+]

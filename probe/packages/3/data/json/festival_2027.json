@@ -1,0 +1,172 @@
+{
+  "festivalId": "rhz-2027",
+  "year": 2027,
+  "name": "RHZ Paketprobe 2027",
+  "startDate": "2027-07-07",
+  "endDate": "2027-07-10",
+  "timeZone": "Europe/Berlin",
+  "programStatus": "FULL_RUNNING_ORDER",
+  "bandIds": [
+    "lab_0",
+    "lab_1",
+    "lab_2",
+    "lab_3",
+    "lab_4",
+    "lab_5",
+    "lab_6",
+    "lab_7",
+    "lab_8",
+    "band_sturmfels"
+  ],
+  "eventIds": [
+    "slot_2027_0",
+    "slot_2027_1",
+    "slot_2027_2",
+    "slot_2027_3",
+    "slot_2027_4",
+    "slot_2027_5",
+    "slot_2027_6",
+    "slot_2027_7",
+    "slot_2027_8",
+    "evt_rhz_2027_band_sturmfels_live_1"
+  ],
+  "dataVersion": 3,
+  "events": [
+    {
+      "eventId": "slot_2027_0",
+      "festivalId": "rhz-2027",
+      "bandId": "lab_0",
+      "type": "BAND",
+      "status": "SHIFTED",
+      "dayDate": "2027-07-07",
+      "stage": "Rock Stage",
+      "startTime": "2027-07-07T18:45",
+      "endTime": "2027-07-07T19:15",
+      "sources": [
+        {
+          "sourceId": "src_rhz_2027_running_order",
+          "sourceName": "RHZ Testdaten - erfundener Spielplan",
+          "url": "https://probe.invalid/src_rhz_2027_running_order",
+          "fetchedAt": "2026-12-14T12:00:00Z"
+        }
+      ]
+    },
+    {
+      "eventId": "slot_2027_1",
+      "festivalId": "rhz-2027",
+      "bandId": "lab_1",
+      "type": "BAND",
+      "status": "SCHEDULED",
+      "dayDate": "2027-07-07",
+      "stage": "Rock Stage",
+      "startTime": "2027-07-07T20:00",
+      "endTime": "2027-07-07T20:45",
+      "sources": []
+    },
+    {
+      "eventId": "slot_2027_2",
+      "festivalId": "rhz-2027",
+      "bandId": "lab_2",
+      "type": "BAND",
+      "status": "SCHEDULED",
+      "dayDate": "2027-07-07",
+      "stage": "Rock Stage",
+      "startTime": "2027-07-07T15:00",
+      "endTime": "2027-07-07T15:40",
+      "sources": []
+    },
+    {
+      "eventId": "slot_2027_3",
+      "festivalId": "rhz-2027",
+      "bandId": "lab_3",
+      "type": "BAND",
+      "status": "SCHEDULED",
+      "dayDate": "2027-07-07",
+      "stage": "Rock Stage",
+      "startTime": "2027-07-07T21:00",
+      "endTime": "2027-07-07T21:50",
+      "sources": []
+    },
+    {
+      "eventId": "slot_2027_4",
+      "festivalId": "rhz-2027",
+      "bandId": "lab_4",
+      "type": "BAND",
+      "status": "SCHEDULED",
+      "dayDate": "2027-07-07",
+      "stage": "Rock Stage",
+      "startTime": "2027-07-07T22:00",
+      "endTime": "2027-07-07T23:00",
+      "sources": []
+    },
+    {
+      "eventId": "slot_2027_5",
+      "festivalId": "rhz-2027",
+      "bandId": "lab_5",
+      "type": "BAND",
+      "status": "SCHEDULED",
+      "dayDate": "2027-07-07",
+      "stage": "Dark Stage",
+      "startTime": "2027-07-07T21:30",
+      "endTime": "2027-07-07T22:00",
+      "sources": []
+    },
+    {
+      "eventId": "slot_2027_6",
+      "festivalId": "rhz-2027",
+      "bandId": "lab_6",
+      "type": "BAND",
+      "status": "SCHEDULED",
+      "dayDate": "2027-07-08",
+      "stage": "Rock Stage",
+      "startTime": "2027-07-08T13:00",
+      "endTime": "2027-07-08T13:30",
+      "sources": []
+    },
+    {
+      "eventId": "slot_2027_7",
+      "festivalId": "rhz-2027",
+      "bandId": "lab_7",
+      "type": "BAND",
+      "status": "SCHEDULED",
+      "dayDate": "2027-07-09",
+      "stage": "Rock Stage",
+      "startTime": "2027-07-09T14:00",
+      "endTime": "2027-07-09T14:30",
+      "sources": []
+    },
+    {
+      "eventId": "slot_2027_8",
+      "festivalId": "rhz-2027",
+      "bandId": "lab_8",
+      "type": "BAND",
+      "status": "SCHEDULED",
+      "dayDate": "2027-07-10",
+      "stage": "Rock Stage",
+      "startTime": "2027-07-10T15:00",
+      "endTime": "2027-07-10T15:30",
+      "sources": []
+    },
+    {
+      "eventId": "evt_rhz_2027_band_sturmfels_live_1",
+      "bandId": "band_sturmfels",
+      "festivalId": "rhz-2027",
+      "type": "BAND",
+      "dayDate": "2027-07-07",
+      "startTime": "2027-07-07T16:00",
+      "endTime": "2027-07-07T16:45",
+      "stage": "Dark Stage",
+      "status": "SCHEDULED",
+      "sources": [
+        {
+          "sourceId": "src_rhz_2027_running_order",
+          "sourceName": "RHZ Testdaten - erfundener Spielplan",
+          "url": "https://probe.invalid/src_rhz_2027_running_order",
+          "fetchedAt": "2026-12-14T12:00:00Z"
+        }
+      ]
+    }
+  ],
+  "publishedAt": null,
+  "sources": []
+}

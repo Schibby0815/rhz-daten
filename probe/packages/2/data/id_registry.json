@@ -1,0 +1,230 @@
+{
+  "version": 1,
+  "bands": [
+    {
+      "bandId": "lab_0",
+      "canonicalName": "Glutwald",
+      "internalSourceKey": "src_rhz_probe_lab_0",
+      "knownAliases": [
+        "Glutwald"
+      ],
+      "requiresManualReview": false
+    },
+    {
+      "bandId": "lab_1",
+      "canonicalName": "Kupfermond",
+      "internalSourceKey": "src_rhz_probe_lab_1",
+      "knownAliases": [
+        "Kupfermond"
+      ],
+      "requiresManualReview": false
+    },
+    {
+      "bandId": "lab_2",
+      "canonicalName": "Nachtmoor",
+      "internalSourceKey": "src_rhz_probe_lab_2",
+      "knownAliases": [
+        "Nachtmoor"
+      ],
+      "requiresManualReview": false
+    },
+    {
+      "bandId": "lab_3",
+      "canonicalName": "Schwarzfarn",
+      "internalSourceKey": "src_rhz_probe_lab_3",
+      "knownAliases": [
+        "Schwarzfarn"
+      ],
+      "requiresManualReview": false
+    },
+    {
+      "bandId": "lab_4",
+      "canonicalName": "Morgenrot",
+      "internalSourceKey": "src_rhz_probe_lab_4",
+      "knownAliases": [
+        "Morgenrot"
+      ],
+      "requiresManualReview": false
+    },
+    {
+      "bandId": "lab_5",
+      "canonicalName": "Nebelgrat",
+      "internalSourceKey": "src_rhz_probe_lab_5",
+      "knownAliases": [
+        "Nebelgrat"
+      ],
+      "requiresManualReview": false
+    },
+    {
+      "bandId": "lab_6",
+      "canonicalName": "Frostzinn Labor",
+      "internalSourceKey": "src_rhz_probe_lab_6",
+      "knownAliases": [
+        "Frostzinn Labor"
+      ],
+      "requiresManualReview": false
+    },
+    {
+      "bandId": "lab_7",
+      "canonicalName": "Kieselwind Labor",
+      "internalSourceKey": "src_rhz_probe_lab_7",
+      "knownAliases": [
+        "Kieselwind Labor"
+      ],
+      "requiresManualReview": false
+    },
+    {
+      "bandId": "lab_8",
+      "canonicalName": "Zinnblitz Labor",
+      "internalSourceKey": "src_rhz_probe_lab_8",
+      "knownAliases": [
+        "Zinnblitz Labor"
+      ],
+      "requiresManualReview": false
+    },
+    {
+      "bandId": "band_sturmfels",
+      "canonicalName": "Sturmfels",
+      "knownAliases": [
+        "Sturmfels"
+      ],
+      "internalSourceKey": "src_rhz_2027_band_sturmfels",
+      "requiresManualReview": false
+    }
+  ],
+  "events": [
+    {
+      "eventId": "slot_2026_0",
+      "festivalId": "rhz-2026",
+      "bandId": "lab_0",
+      "type": "BAND",
+      "slotIndex": 1
+    },
+    {
+      "eventId": "slot_2026_1",
+      "festivalId": "rhz-2026",
+      "bandId": "lab_1",
+      "type": "BAND",
+      "slotIndex": 1
+    },
+    {
+      "eventId": "slot_2026_2",
+      "festivalId": "rhz-2026",
+      "bandId": "lab_2",
+      "type": "BAND",
+      "slotIndex": 1
+    },
+    {
+      "eventId": "slot_2026_3",
+      "festivalId": "rhz-2026",
+      "bandId": "lab_3",
+      "type": "BAND",
+      "slotIndex": 1
+    },
+    {
+      "eventId": "slot_2026_4",
+      "festivalId": "rhz-2026",
+      "bandId": "lab_4",
+      "type": "BAND",
+      "slotIndex": 1
+    },
+    {
+      "eventId": "slot_2026_5",
+      "festivalId": "rhz-2026",
+      "bandId": "lab_5",
+      "type": "BAND",
+      "slotIndex": 1
+    },
+    {
+      "eventId": "slot_2026_6",
+      "festivalId": "rhz-2026",
+      "bandId": "lab_6",
+      "type": "BAND",
+      "slotIndex": 1
+    },
+    {
+      "eventId": "slot_2026_7",
+      "festivalId": "rhz-2026",
+      "bandId": "lab_7",
+      "type": "BAND",
+      "slotIndex": 1
+    },
+    {
+      "eventId": "slot_2026_8",
+      "festivalId": "rhz-2026",
+      "bandId": "lab_8",
+      "type": "BAND",
+      "slotIndex": 1
+    },
+    {
+      "eventId": "slot_2027_0",
+      "festivalId": "rhz-2027",
+      "bandId": "lab_0",
+      "type": "BAND",
+      "slotIndex": 1
+    },
+    {
+      "eventId": "slot_2027_1",
+      "festivalId": "rhz-2027",
+      "bandId": "lab_1",
+      "type": "BAND",
+      "slotIndex": 1
+    },
+    {
+      "eventId": "slot_2027_2",
+      "festivalId": "rhz-2027",
+      "bandId": "lab_2",
+      "type": "BAND",
+      "slotIndex": 1
+    },
+    {
+      "eventId": "slot_2027_3",
+      "festivalId": "rhz-2027",
+      "bandId": "lab_3",
+      "type": "BAND",
+      "slotIndex": 1
+    },
+    {
+      "eventId": "slot_2027_4",
+      "festivalId": "rhz-2027",
+      "bandId": "lab_4",
+      "type": "BAND",
+      "slotIndex": 1
+    },
+    {
+      "eventId": "slot_2027_5",
+      "festivalId": "rhz-2027",
+      "bandId": "lab_5",
+      "type": "BAND",
+      "slotIndex": 1
+    },
+    {
+      "eventId": "slot_2027_6",
+      "festivalId": "rhz-2027",
+      "bandId": "lab_6",
+      "type": "BAND",
+      "slotIndex": 1
+    },
+    {
+      "eventId": "slot_2027_7",
+      "festivalId": "rhz-2027",
+      "bandId": "lab_7",
+      "type": "BAND",
+      "slotIndex": 1
+    },
+    {
+      "eventId": "slot_2027_8",
+      "festivalId": "rhz-2027",
+      "bandId": "lab_8",
+      "type": "BAND",
+      "slotIndex": 1
+    },
+    {
+      "eventId": "evt_rhz_2027_band_sturmfels_live_1",
+      "festivalId": "rhz-2027",
+      "bandId": "band_sturmfels",
+      "type": "BAND",
+      "slotIndex": 1
+    }
+  ]
+}

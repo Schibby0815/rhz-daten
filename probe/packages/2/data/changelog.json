@@ -1,0 +1,36 @@
+[
+  {
+    "changeId": "chg_rhz_2027_v2_new_band_fd1f92aac96e",
+    "festivalId": "rhz-2027",
+    "dataVersion": 2,
+    "timestamp": "2026-12-14T12:00:00Z",
+    "type": "NEW_BAND",
+    "bandId": "band_sturmfels",
+    "eventId": "evt_rhz_2027_band_sturmfels_live_1",
+    "oldValue": null,
+    "newValue": "Sturmfels",
+    "source": {
+      "sourceId": "src_rhz_2027_running_order",
+      "sourceName": "RHZ Testdaten - erfundener Spielplan",
+      "url": "https://probe.invalid/src_rhz_2027_running_order",
+      "fetchedAt": "2026-12-14T12:00:00Z"
+    }
+  },
+  {
+    "changeId": "chg_rhz_2027_v2_time_shift_65ba82f6fc85",
+    "festivalId": "rhz-2027",
+    "dataVersion": 2,
+    "timestamp": "2026-12-14T12:00:00Z",
+    "type": "TIME_SHIFT",
+    "bandId": "lab_0",
+    "eventId": "slot_2027_0",
+    "oldValue": "2027-07-07T18:00 - 2027-07-07T18:30",
+    "newValue": "2027-07-07T18:30 - 2027-07-07T19:00",
+    "source": {
+      "sourceId": "src_rhz_2027_running_order",
+      "sourceName": "RHZ Testdaten - erfundener Spielplan",
+      "url": "https://probe.invalid/src_rhz_2027_running_order",
+      "fetchedAt": "2026-12-14T12:00:00Z"
+    }
+  }
+]

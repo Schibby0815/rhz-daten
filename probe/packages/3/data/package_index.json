@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "channel": "production",
+  "packageSequence": 3,
+  "publishedAt": "2026-12-30T00:18:44Z",
+  "keyId": "rhz-test-probe-30",
+  "latestYear": 2027,
+  "years": [
+    {
+      "festivalId": "rhz-2026",
+      "year": 2026,
+      "dataVersion": 1
+    },
+    {
+      "festivalId": "rhz-2027",
+      "year": 2027,
+      "dataVersion": 3
+    }
+  ],
+  "files": [
+    {
+      "path": "bands.json",
+      "sizeBytes": 942,
+      "sha256": "2325f745a2b4b15d0baca9cdb797f3d7a7c8586707d17451f35bb2d6b6e5fd5e"
+    },
+    {
+      "path": "changelog.json",
+      "sizeBytes": 1733,
+      "sha256": "2a08580d3fa46ff06309eb0ab2634d9375532c222aa7ffa480ec91444708d094"
+    },
+    {
+      "path": "id_registry.json",
+      "sizeBytes": 5030,
+      "sha256": "67fbe96c55e86260c779f0d7d3ce0ac438c778e5b916ffff60718f043a805606"
+    },
+    {
+      "path": "json/festival_2026.json",
+      "sizeBytes": 3384,
+      "sha256": "ca31cb01d440ca586f60f3dfbb8de2e1391877df01f9ff38fdef8d456613090a"
+    },
+    {
+      "path": "json/festival_2027.json",
+      "sizeBytes": 4313,
+      "sha256": "744dc0a6edb402ea4e705f6fc26e8954d50c6aa961cbc0e9ab3496334aa8b44a"
+    },
+    {
+      "path": "manifest.json",
+      "sizeBytes": 512,
+      "sha256": "c4746c8eb2cac107581eff3d688ce7945f0a06f161207d762dcdd0e6ea5750a6"
+    },
+    {
+      "path": "themes.json",
+      "sizeBytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    }
+  ]
+}
